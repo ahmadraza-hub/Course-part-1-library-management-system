@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+        }
+        .card-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        .btn-custom {
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-custom:hover {
+            transform: scale(1.05);
+        }
+        h1 {
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-box">
+        <h1>📚 Library Management System</h1>
+        <a href="{% url 'home' %}" class="btn btn-warning btn-custom m-2">User Panel</a>
+        <a href="/admin/" class="btn btn-light btn-custom m-2">Admin Panel</a>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- {% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex justify-content-center align-items-center" style="height:100vh;">
+    <div class="text-center">
+        <h1 class="mb-4">📚 Library Management System</h1>
+        <a href="{% url 'home' %}" class="btn btn-primary btn-lg m-2">User Panel</a>
+        <a href="/admin/" class="btn btn-dark btn-lg m-2">Admin Panel</a>
+    </div>
+</body>
+</html> -->
